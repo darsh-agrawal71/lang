@@ -4,8 +4,6 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import static cmd.Globals.*;
-
 public enum VariableValueCommand implements VariableValueCommandExecutable {
     MOV(Globals::set),
     DECL(Globals::declvar),

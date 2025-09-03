@@ -1,10 +1,8 @@
 package cmd;
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
 
-import static cmd.Globals.*;
+import java.util.List;
+
+import static cmd.Globals.bool;
 public enum OneArgumentCommand implements OneArgumentCommandExecutable {
     SQRT(fix3(Math::sqrt)),
     CBRT(fix3(Math::cbrt)),
